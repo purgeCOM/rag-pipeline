@@ -2,7 +2,7 @@
 
 A multi-modal RAG pipeline for long-document understanding on the MMLongBench-Doc dataset.
 
-## Features
+## Feature
 
 - **Multiple Pipeline Types**: TextRAG, MultimodalRAG, MultimodalRAGOnline, MultimodalRAGLLMRerank
 - **Vision + Text Retrieval**: ColPali embeddings + FAISS vector search
